@@ -13,10 +13,11 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 
 ### The challenge
+<img width="835" height="867" alt="image" src="https://github.com/user-attachments/assets/f83a1f1f-145f-4879-838d-eb6dd2e80d4d" />
 
 
 ### Screenshot
-
+<img width="1185" height="880" alt="image" src="https://github.com/user-attachments/assets/66ec0fdc-070c-407e-8218-3bbfaebb516f" />
 
 ### Links
 
@@ -29,6 +30,4 @@ i used GoogleAI because im a newbie and i asked for help with some problems whic
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-- Instagram - [@dewrn_ii] ()
+- Frontend Mentor - [@dewrni](https://www.frontendmentor.io/profile/dewrni)
